@@ -1,0 +1,10 @@
+{
+	"title"		:	"Weapon Properties Editor",
+	"type"		:	"ServerContent",
+	"tags"		:	["roleplay"],
+	"ignore"	:	[
+		"*.png",
+		"*.jpg",
+		"*.gma"
+	]
+}
